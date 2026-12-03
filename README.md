@@ -26,7 +26,11 @@ Building **[HiredFolio](https://hiredfolio.com/?utm_source=github&utm_medium=ref
 
 **Under the hood** — pnpm monorepo: React 19 + Vite front, Hono API with OpenAPI docs, Chrome extension (Manifest V3), PostgreSQL + Prisma, Redis + BullMQ workers, Docker on a VPS with Coolify and blue-green deploys, Sentry + PostHog, CI on GitHub Actions.
 
-Also building **[askfama](https://askfama.com)** — write a post once and it goes out to TikTok, Instagram and YouTube at the time you pick, with the right caption and format for each platform. Bun monorepo: Hono API, React 19 + Vite + Tailwind 4 dashboard, PostgreSQL + Prisma, Redis + BullMQ workers, S3-compatible media storage, on a single VPS.
+Also building **[askfama](https://askfama.com)** — write a post once and it goes out to TikTok, Instagram and YouTube at the time you pick, with the right caption and format for each platform.
+
+<a href="https://askfama.com"><img src="assets/askfama.webp" alt="askfama — post once, land everywhere: schedule one post to TikTok, Instagram and YouTube" width="100%"></a>
+
+**Under the hood** — Bun monorepo: Hono API, React 19 + Vite + Tailwind 4 dashboard, PostgreSQL + Prisma, Redis + BullMQ workers, S3-compatible media storage, on a single VPS.
 
 
 ---
