@@ -2,7 +2,9 @@
 
 # Lucas Zebre
 
-**Fullstack / Product Engineer · Building [HiredFolio](https://hiredfolio.com/?utm_source=github&utm_medium=referral&utm_campaign=directory-listings&utm_content=profile-readme)**
+**Fullstack / Product Engineer · Building [HiredFolio](https://hiredfolio.com/?utm_source=github&utm_medium=referral&utm_campaign=directory-listings&utm_content=profile-readme) & [askfama](https://askfama.com)**
+
+[lucaszebre.com](https://lucaszebre.com)
 
 
 
@@ -24,13 +26,15 @@ Building **[HiredFolio](https://hiredfolio.com/?utm_source=github&utm_medium=ref
 
 **Under the hood** — pnpm monorepo: React 19 + Vite front, Hono API with OpenAPI docs, Chrome extension (Manifest V3), PostgreSQL + Prisma, Redis + BullMQ workers, Docker on a VPS with Coolify and blue-green deploys, Sentry + PostHog, CI on GitHub Actions.
 
+Also building **[askfama](https://askfama.com)** — write a post once and it goes out to TikTok, Instagram and YouTube at the time you pick, with the right caption and format for each platform. Bun monorepo: Hono API, React 19 + Vite + Tailwind 4 dashboard, PostgreSQL + Prisma, Redis + BullMQ workers, S3-compatible media storage, on a single VPS.
+
 
 ---
 
 ### 📍 Next
 
-Apprentice Web Engineer at **Holis** until **January 2027**.
-From **February 2027** I'm open to **Product Engineer** roles (Paris or remote) while completing a **Bac+5** (master's level). If you're building something and want someone who ships end to end, let's talk.
+Apprentice Web Engineer at **Holis** until **January 2027**, when I finish my **Bac+3** (bachelor's degree).
+From **February 2027** I'm open to **Product Engineer** roles (Paris or remote). If you're building something and want someone who ships end to end, let's talk.
 
 ---
 
@@ -38,7 +42,7 @@ From **February 2027** I'm open to **Product Engineer** roles (Paris or remote) 
 
 ```
 Frontend   →  React · TypeScript · Vite · TailwindCSS · Redux Toolkit
-Backend    →  Hono · Node.js · Prisma · BullMQ
+Backend    →  Hono · Node.js · Bun · Prisma · BullMQ
 Data       →  PostgreSQL · Redis
 AI         →  Anthropic SDK · OpenAI SDK
 DevOps     →  Docker · Coolify · GitHub Actions · Blue-Green Deploys
@@ -59,7 +63,7 @@ Also       →  Next.js · NestJS · Express · MongoDB
 
 <div align="center">
 
-Apprentice Web Engineer @ Holis · Open to Product Engineer roles from Feb 2027 · Shipping HiredFolio 🛠️
+Apprentice Web Engineer @ Holis · Open to Product Engineer roles from Feb 2027 · Shipping HiredFolio & askfama 🛠️ · [lucaszebre.com](https://lucaszebre.com)
 
 ![visitors](https://komarev.com/ghpvc/?username=lucaszebre&color=ff6b4a&style=flat-square)
 
